@@ -12,12 +12,8 @@ have revealed a correlation between dynamics of prices on stock markets and the 
 and  social  media  resources  (R.  Peterson  “Trading  on  Sentiment:  The  Power  of  Minds  over 
 Markets”, P. Tetlock “The Role of Media in Finance”, S. Yang and S. Mo “Social Media and News 
 Sentiment Analysis for Advanced Investment Strategies”). 
-GIST platform
- is a tool for making investment decisions in the world of based on the 
-analysis and evaluation of information flow with the application of Artificial Intelligence. 
-GIST  platform
-  employs  the  latest  Big  Data  and  Machine  Learning  technologies  to 
-automate the following tasks: 
+GIST platform is a tool for making investment decisions in the world of based on the analysis and evaluation of information flow with the application of Artificial Intelligence. 
+GIST  platform employs  the  latest  Big  Data  and  Machine  Learning  technologies  to automate the following tasks: 
 <br>
 ●
 collection of information from an unlimited number of sources; 
@@ -40,16 +36,12 @@ A  non-public  test  version  has  been  launched.
 English  is  used  for  search  and 
 recognition
 . 
-GIST platform
- continuously seaches for all messages related to the concept of crypto 
-assets (also finding the original source of reposted messages
-)
-. It automatically tracks a variety of 
+GIST platform continuously seaches for all messages related to the concept of crypto 
+assets (also finding the original source of reposted messages). It automatically tracks a variety of 
 public and private sources of information ( media, information portals, forums, chats, channels, 
 Twitter, social networks) in order to identify and process messages related to cryptocurrency, ICO, 
 blockchain, tokens, etc. 
-GIST  platform
-  uses  state-of-the-art  approaches  of  computer  linguistics  (syntactical, 
+<br>GIST  platform uses  state-of-the-art  approaches  of  computer  linguistics  (syntactical, 
 semantic and morphological text analyses; domain ontology; sentiment analysis; topic modeling) 
 and deep learning methods (recurrent neural networks) for automatic analysis of the collected 
 information. By using graph algorithms, GIST ranks messages and information sources according 
