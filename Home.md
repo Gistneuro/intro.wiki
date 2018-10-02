@@ -1,4 +1,4 @@
-undamental  research  projects  in  the field  of  behavioral  economics  have shown  that 
+Fundamental  research  projects  in  the field  of  behavioral  economics  have shown  that 
 decisions  made  by  market  participants  are  often  irrational  and  influenced  by  psychological, 
 cognitive, emotional and social factors. Several Nobel Prizes in economics were awarded for the 
 research in this field of economics (Daniel Kahneman (2002), Robert Schiller (2013), Richard 
