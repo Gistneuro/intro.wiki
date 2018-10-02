@@ -1,4 +1,5 @@
 A little history about the development of the cryptomarket.
+
 Such concepts as virtual currency and token are not new at all. The first experiments have 
 been carried out in 1980s – long before the advent of cryptocurrency in its modern sense. 
 By definition, they were tokens representing the fiducial currencies with the possibility of 
