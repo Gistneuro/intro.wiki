@@ -21,15 +21,15 @@ automate the following tasks:
 <br>
 ●
 collection of information from an unlimited number of sources; 
-●
+<br>●
 content and sentiment analysis;  
-●
+<br>●
 filtering of information according by its relevance to the crypto assets market;  
-●
+<br>●
 clusterization of information by topics and news events; 
-●
+<br>●
 ranking of information and sources by their impact on the crypto assets market; 
-●
+<br>●
 evaluation of the actual information background for making investment decisions. 
 A  non-public  test  version  has  been  launched.
 English  is  used  for  search  and 
