@@ -5,6 +5,7 @@ research in this field of economics (Daniel Kahneman (2002), Robert Schiller (20
 Thaler (2017)). Excessive or insufficient response to news information is one of the reasons of the 
 investors irrational behavior. This problem is particularly acute in the crypto assets market, as its 
 high volatility is largely caused by an information background determinant.  
+
 Development of information technologies and Artificial Intelligence has made it possible 
 to analyze information from various information sources automatically. A number of recent studies 
 have revealed a correlation between dynamics of prices on stock markets and the content of news 
