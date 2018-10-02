@@ -18,9 +18,7 @@ GIST  platform employs  the  latest  Big  Data  and  Machine  Learning  technolo
 ●collection of information from an unlimited number of sources; 
 <br>
 ●content and sentiment analysis;  
-<br>
 ●filtering of information according by its relevance to the crypto assets market;  
-<br>
 ●clusterization of information by topics and news events; 
 <br>
 ●ranking of information and sources by their impact on the crypto assets market; 
