@@ -18,6 +18,7 @@ analysis and evaluation of information flow with the application of Artificial I
 GIST  platform
   employs  the  latest  Big  Data  and  Machine  Learning  technologies  to 
 automate the following tasks: 
+<br>
 ●
 collection of information from an unlimited number of sources; 
 ●
